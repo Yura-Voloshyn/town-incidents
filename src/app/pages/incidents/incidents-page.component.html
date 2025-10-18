@@ -1,0 +1,38 @@
+<section class="incidents-layout" role="main" aria-label="Incidents dashboard">
+  <div class="filters-panel" role="search" aria-label="Filter incidents">
+    <incidents-filters
+      [categories]="(categories$ | async) ?? []"
+      (searchChange)="onSearch($event)"
+      (filtersChange)="onFiltersChange($event)"
+    ></incidents-filters>
+  </div>
+
+  <div class="content-panel">
+    <div class="map-wrapper" role="region" aria-label="Incidents map visualization">
+      <incidents-map [incidents]="(allFiltered$ | async) ?? []"></incidents-map>
+    </div>
+
+    <div class="list-wrapper" role="region" aria-label="Incidents table">
+      <div class="list-header">
+        <h2 class="list-title">Incidents</h2>
+        @if (loading()) {
+          <div class="loader" role="status" aria-live="polite" aria-label="Loading incidents"></div>
+        }
+      </div>
+
+      @if (error()) {
+        <div class="error-container" role="alert" aria-live="assertive">
+          <div class="error-message">{{ error() }}</div>
+          <button class="error-retry-btn" (click)="onRetry()">Retry</button>
+        </div>
+      }
+
+      <incidents-table
+        [incidents]="(paged$ | async) ?? []"
+        (sortChange)="onSortChange($event)"
+        (pageChange)="onPageChange($event)"
+        (pageSizeChange)="onPageSizeChange($event)"
+      ></incidents-table>
+    </div>
+  </div>
+</section>

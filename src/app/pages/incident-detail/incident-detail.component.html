@@ -1,0 +1,20 @@
+@let i = incident$ | async;
+@if (i) {
+  <section class="detail">
+    <button class="back-btn" type="button" (click)="back()">← Back</button>
+    <h2 class="title">{{ i.title }}</h2>
+    <div class="meta">
+      Category: {{ i.category }} · Severity: {{ i.severity }} ·
+      {{ i.createdAt | date:'medium' }}
+    </div>
+    <p class="description">{{ i.description }}</p>
+    <div class="coords">
+      Location: {{ i.location.lat }}, {{ i.location.lng }}
+    </div>
+  </section>
+} @else {
+  <section class="detail">
+    <button class="back-btn" type="button" (click)="back()">← Back</button>
+    <h2 class="title">Incident not found</h2>
+  </section>
+}

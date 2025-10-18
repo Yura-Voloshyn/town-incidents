@@ -1,0 +1,31 @@
+.table-toolbar {
+  padding: 8px 12px;
+  border-bottom: 1px solid #e5e7eb;
+  display: flex;
+  justify-content: space-between
+}
+
+.pagination-controls {
+  display: flex;
+  align-items: center;
+  gap: 8px
+}
+
+.incidents-table {
+  width: 100%;
+  border-collapse: collapse
+}
+
+.incidents-table th, .incidents-table td {
+  border-top: 1px solid #e5e7eb;
+  padding: 8px
+}
+
+.sortable {
+  cursor: pointer;
+  color: #2563eb
+}
+
+.incidents-table tr:hover {
+  background: #f9fafb
+}

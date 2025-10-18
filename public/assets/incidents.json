@@ -1,0 +1,290 @@
+[
+  {
+    "id": 1,
+    "title": "Minor traffic collision",
+    "category": "Accident",
+    "severity": 2,
+    "createdAt": "2025-01-03T08:25:00Z",
+    "description": "Two cars collided at low speed. No injuries reported.",
+    "location": {
+      "lat": 50.4505,
+      "lng": 30.5231
+    }
+  },
+  {
+    "id": 2,
+    "title": "Warehouse fire reported",
+    "category": "Fire",
+    "severity": 4,
+    "createdAt": "2025-01-04T12:10:00Z",
+    "description": "Firefighters dispatched to industrial area.",
+    "location": {
+      "lat": 50.456,
+      "lng": 30.52
+    }
+  },
+  {
+    "id": 3,
+    "title": "Pickpocket incident",
+    "category": "Crime",
+    "severity": 2,
+    "createdAt": "2025-01-05T18:45:00Z",
+    "description": "Wallet stolen on public transport.",
+    "location": {
+      "lat": 50.447,
+      "lng": 30.53
+    }
+  },
+  {
+    "id": 4,
+    "title": "Flooded underpass",
+    "category": "Flood",
+    "severity": 3,
+    "createdAt": "2025-01-06T06:30:00Z",
+    "description": "Heavy rain caused water accumulation.",
+    "location": {
+      "lat": 50.452,
+      "lng": 30.515
+    }
+  },
+  {
+    "id": 5,
+    "title": "Road maintenance on Main Ave",
+    "category": "Roadwork",
+    "severity": 1,
+    "createdAt": "2025-01-02T09:00:00Z",
+    "description": "Lane closures from 9am to 5pm.",
+    "location": {
+      "lat": 50.455,
+      "lng": 30.528
+    }
+  },
+  {
+    "id": 6,
+    "title": "Power outage in District 3",
+    "category": "Power Outage",
+    "severity": 3,
+    "createdAt": "2025-01-07T03:20:00Z",
+    "description": "Technicians investigating substation issue.",
+    "location": {
+      "lat": 50.46,
+      "lng": 30.532
+    }
+  },
+  {
+    "id": 7,
+    "title": "Multi-vehicle crash",
+    "category": "Accident",
+    "severity": 5,
+    "createdAt": "2025-01-08T07:15:00Z",
+    "description": "Major crash causing significant delays.",
+    "location": {
+      "lat": 50.462,
+      "lng": 30.52
+    }
+  },
+  {
+    "id": 8,
+    "title": "Apartment kitchen fire",
+    "category": "Fire",
+    "severity": 3,
+    "createdAt": "2025-01-08T10:55:00Z",
+    "description": "Contained quickly by residents.",
+    "location": {
+      "lat": 50.448,
+      "lng": 30.535
+    }
+  },
+  {
+    "id": 9,
+    "title": "Burglary in residential area",
+    "category": "Crime",
+    "severity": 3,
+    "createdAt": "2025-01-09T22:05:00Z",
+    "description": "Police investigating break-in.",
+    "location": {
+      "lat": 50.444,
+      "lng": 30.517
+    }
+  },
+  {
+    "id": 10,
+    "title": "River level rising",
+    "category": "Flood",
+    "severity": 4,
+    "createdAt": "2025-01-10T05:40:00Z",
+    "description": "Authorities monitoring water levels.",
+    "location": {
+      "lat": 50.461,
+      "lng": 30.538
+    }
+  },
+  {
+    "id": 11,
+    "title": "Bridge resurfacing",
+    "category": "Roadwork",
+    "severity": 2,
+    "createdAt": "2025-01-10T11:00:00Z",
+    "description": "Nighttime construction with detours.",
+    "location": {
+      "lat": 50.449,
+      "lng": 30.519
+    }
+  },
+  {
+    "id": 12,
+    "title": "City block blackout",
+    "category": "Power Outage",
+    "severity": 4,
+    "createdAt": "2025-01-11T01:10:00Z",
+    "description": "Transformer failure suspected.",
+    "location": {
+      "lat": 50.454,
+      "lng": 30.521
+    }
+  },
+  {
+    "id": 13,
+    "title": "Hit-and-run reported",
+    "category": "Crime",
+    "severity": 4,
+    "createdAt": "2025-01-11T19:25:00Z",
+    "description": "Witnesses sought for vehicle description.",
+    "location": {
+      "lat": 50.446,
+      "lng": 30.524
+    }
+  },
+  {
+    "id": 14,
+    "title": "Storm drain overflow",
+    "category": "Flood",
+    "severity": 2,
+    "createdAt": "2025-01-12T08:05:00Z",
+    "description": "Localized street flooding.",
+    "location": {
+      "lat": 50.453,
+      "lng": 30.541
+    }
+  },
+  {
+    "id": 15,
+    "title": "Gas leak near market",
+    "category": "Accident",
+    "severity": 4,
+    "createdAt": "2025-01-12T14:20:00Z",
+    "description": "Area cordoned off by emergency services.",
+    "location": {
+      "lat": 50.459,
+      "lng": 30.527
+    }
+  },
+  {
+    "id": 16,
+    "title": "Electrical line repair",
+    "category": "Power Outage",
+    "severity": 2,
+    "createdAt": "2025-01-13T09:35:00Z",
+    "description": "Scheduled maintenance may cause brief outages.",
+    "location": {
+      "lat": 50.451,
+      "lng": 30.533
+    }
+  },
+  {
+    "id": 17,
+    "title": "Armed robbery at store",
+    "category": "Crime",
+    "severity": 5,
+    "createdAt": "2025-01-13T21:15:00Z",
+    "description": "Suspect fled scene; investigation ongoing.",
+    "location": {
+      "lat": 50.442,
+      "lng": 30.529
+    }
+  },
+  {
+    "id": 18,
+    "title": "Underground pipe burst",
+    "category": "Accident",
+    "severity": 3,
+    "createdAt": "2025-01-14T02:05:00Z",
+    "description": "Water supply interruptions expected.",
+    "location": {
+      "lat": 50.457,
+      "lng": 30.516
+    }
+  },
+  {
+    "id": 19,
+    "title": "Wildfire smoke drift",
+    "category": "Fire",
+    "severity": 2,
+    "createdAt": "2025-01-14T13:50:00Z",
+    "description": "Air quality advisory issued.",
+    "location": {
+      "lat": 50.445,
+      "lng": 30.536
+    }
+  },
+  {
+    "id": 20,
+    "title": "Overbank flooding alert",
+    "category": "Flood",
+    "severity": 5,
+    "createdAt": "2025-01-15T04:30:00Z",
+    "description": "Evacuation readiness recommended.",
+    "location": {
+      "lat": 50.463,
+      "lng": 30.534
+    }
+  },
+  {
+    "id": 21,
+    "title": "Pothole repairs",
+    "category": "Roadwork",
+    "severity": 1,
+    "createdAt": "2025-01-15T12:00:00Z",
+    "description": "City crews repairing major routes.",
+    "location": {
+      "lat": 50.4525,
+      "lng": 30.5237
+    }
+  },
+  {
+    "id": 22,
+    "title": "Substation overload",
+    "category": "Power Outage",
+    "severity": 5,
+    "createdAt": "2025-01-16T00:30:00Z",
+    "description": "Rolling blackouts possible overnight.",
+    "location": {
+      "lat": 50.458,
+      "lng": 30.522
+    }
+  },
+  {
+    "id": 23,
+    "title": "Vehicle fire on ring road",
+    "category": "Fire",
+    "severity": 4,
+    "createdAt": "2025-01-16T07:45:00Z",
+    "description": "Single vehicle fire, no injuries.",
+    "location": {
+      "lat": 50.4475,
+      "lng": 30.5155
+    }
+  },
+  {
+    "id": 24,
+    "title": "Sinkhole near park",
+    "category": "Accident",
+    "severity": 5,
+    "createdAt": "2025-01-16T15:10:00Z",
+    "description": "Area closed pending assessment.",
+    "location": {
+      "lat": 50.4495,
+      "lng": 30.5375
+    }
+  }
+]

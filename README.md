@@ -1,59 +1,40 @@
-# TownIncidents
+# Town Incidents (Angular SPA)
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 20.3.5.
+## Install & Run
+- npm i && npm start
+- Open http://localhost:4200
 
-## Development server
+## Project Structure
+- src/app/models: TypeScript interfaces (Incident)
+- src/app/services: IncidentsService, ToastService
+- src/app/components: Reusable UI (filters, table, map, toast)
+- src/app/pages/incidents: Main incidents list page
+- src/app/pages/incident-detail: Detail page at /incident/:id
+- src/app/interceptors: HTTP functional interceptor
+- src/app/utils: Pagination/sorting helpers, filter utilities, array utilities
+- src/environments: Environment configuration
+- public/assets/incidents.json: Mock data
 
-To start a local development server, run:
+## Features
+- List with client-side pagination, sort (createdAt, severity), debounced search
+- Leaflet map with markers and popups; live updates from filters
+- Reactive filters: category multi-select, severity range, date range
+- Detail page with 404 handling and Back nav
+- Loading indicator and toast errors via HTTP interceptor
+- RxJS: switchMap, debounceTime, catchError
+- Standalone components (Angular 20)
 
-```bash
-ng serve
-```
+## Data Source
+- Local mock JSON at public/assets/incidents.json
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+## Tests (Jasmine/Karma)
+- IncidentsService: list(), getById() and filter application
+- Filters component: emits filters and search changes
+- Filter utilities: unit tests for filtering logic
 
-## Code scaffolding
+Run tests: `npm test`
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
-
-```bash
-ng generate component component-name
-```
-
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
-
-```bash
-ng generate --help
-```
-
-## Building
-
-To build the project run:
-
-```bash
-ng build
-```
-
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
-
-## Running unit tests
-
-To execute unit tests with the [Karma](https://karma-runner.github.io) test runner, use the following command:
-
-```bash
-ng test
-```
-
-## Running end-to-end tests
-
-For end-to-end (e2e) testing, run:
-
-```bash
-ng e2e
-```
-
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+## Known Limitations
+- Minimal styling; basic native controls
+- Client-side only (no server); OSM tiles require internet
+- Simple toast implementation (no animations)

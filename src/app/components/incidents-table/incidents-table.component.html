@@ -1,0 +1,39 @@
+<div class="table-toolbar">
+  <div class="pagination-controls">
+    <button type="button" (click)="onPrev()">Prev</button>
+    <button type="button" (click)="onNext()">Next</button>
+    <label>Page size
+      <select (change)="onPageSize($event)">
+        <option [selected]="pageSize===5" [value]="5">5</option>
+        <option [selected]="pageSize===10" [value]="10">10</option>
+        <option [value]="20">20</option>
+      </select>
+    </label>
+  </div>
+</div>
+<table class="incidents-table">
+  <thead>
+  <tr>
+    <th>Id</th>
+    <th>Title</th>
+    <th>Category</th>
+    <th (click)="onSort('severity')" class="sortable">Severity</th>
+    <th (click)="onSort('createdAt')" class="sortable">Created</th>
+    <th>Location</th>
+    <th></th>
+  </tr>
+  </thead>
+  <tbody>
+    @for (i of incidents; track i.id) {
+      <tr>
+        <td>{{ i.id }}</td>
+        <td>{{ i.title }}</td>
+        <td>{{ i.category }}</td>
+        <td>{{ i.severity }}</td>
+        <td>{{ i.createdAt | date:'medium' }}</td>
+        <td>{{ i.location.lat }}, {{ i.location.lng }}</td>
+        <td><a [routerLink]="['/incident', i.id]">Open</a></td>
+      </tr>
+    }
+  </tbody>
+</table>
